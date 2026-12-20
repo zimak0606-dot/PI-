@@ -1,20 +1,21 @@
-# IDE
-.idea/
+# Временные файлы Word
+~$*.docx
+
+# Редакторы и операционная система
+.DS_Store
+Thumbs.db
 .vscode/
-*.suo
-*.user
+.idea/
 
-# Build artifacts
-bin/
-obj/
-build/
-dist/
-
-# Python
+# Python и сборка
 __pycache__/
 *.py[cod]
 .venv/
+venv/
+dist/
+build/
 
-# OS
-.DS_Store
-Thumbs.db
+# Локальные секреты
+.env
+.env.*
+!.env.example
