@@ -1,0 +1,20 @@
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+
+# Build artifacts
+bin/
+obj/
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
